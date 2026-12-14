@@ -53,7 +53,7 @@
         <h1 id="hero-title">Big fun for <span>little</span> minds!</h1>
         <p>Step into a happy world of animated stories, playful learning, fun words and sing-along adventures made for curious little learners.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#watch">▶ Watch videos</a>
+          <a class="btn btn-primary" href="https://www.youtube.com/@SuperTots-j5c?sub_confirmation=1">▶ Watch videos</a>
           <a class="btn btn-light" href="https://www.youtube.com/@SuperTots-j5c?sub_confirmation=1" target="_blank" rel="noopener">♥ Subscribe</a>
         </div>
         <div class="trust"><span>🎨 Colourful cartoons</span><span>📚 Learn through play</span><span>💛 Family-friendly fun</span></div>
@@ -75,22 +75,6 @@
     </section>
   </main>
   <footer class="shell">Made with 💛 for little learners · <a href="https://www.youtube.com/@SuperTots-j5c" target="_blank" rel="noopener">SUPER TOTS on YouTube</a></footer>
-<script>
-  (function () {
-    const player = document.getElementById('superTotsPlayer');
-    const buttons = Array.from(document.querySelectorAll('.playlist-item'));
-    const openLink = document.getElementById('openSelectedVideo');
-    buttons.forEach((button) => {
-      button.addEventListener('click', () => {
-        const videoId = button.dataset.videoId;
-        const videoUrl = button.dataset.videoUrl;
-        if (!videoId || !player) return;
-        player.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?playsinline=1&rel=0';
-        if (openLink) openLink.href = videoUrl;
-        buttons.forEach((item) => item.setAttribute('aria-current', item === button ? 'true' : 'false'));
-      });
-    });
-  })();
-</script>
+
 </body>
 </html>
